@@ -1,0 +1,16 @@
+.loadingg{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+}
+
+/* .loader{
+    position: relative;
+    bottom: 100px;
+} */
+
+
